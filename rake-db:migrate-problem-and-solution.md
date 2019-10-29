@@ -16,3 +16,13 @@ PG::ConnectionBad: FATAL:  database "todos" does not exist
 ### rake db:create
 ### rake db:migrate
 
+
+### **PROBLEM_02**
+rspec .\spec\features\user_creates_todo_spec.rb
+Migrations are pending. To resolve this issue, run:
+
+        bin/rails db:migrate RAILS_ENV=test
+No examples found.
+
+### Solution:
+rails db:migrate RAILS_ENV=test
