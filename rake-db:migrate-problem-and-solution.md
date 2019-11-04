@@ -26,3 +26,6 @@ No examples found.
 
 ### Solution:
 rails db:migrate RAILS_ENV=test
+
+
+### PROBLEM_03
