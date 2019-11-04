@@ -29,3 +29,9 @@ rails db:migrate RAILS_ENV=test
 
 
 ### PROBLEM_03
+
+C:\Users\Mahi Chowdhury\Desktop\mahi\todo_test>rake
+rake aborted!
+NoMethodError: undefined method `last_comment' for #<Rake::Application:0x00000000050c0e90>
+C:/Users/Mahi Chowdhury/Desktop/mahi/todo_test/Rakefile:6:in `<top (required)>'
+(See full trace by running task with --trace)
